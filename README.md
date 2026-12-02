@@ -1,7 +1,7 @@
 # CSC584 Individual Assignment 2 – Student Profile Management System
 
-* **Student Name:** Muhammad Izzat Hakimi bin Khairudin
-* **Student ID:** 2025124107
+* **Student Name:** Alif Imran Bin Thaffawi
+* **Student ID:** 2025164661
 * **Course:** CSC584 – Enterprise Programming
 
 ## Project Description
