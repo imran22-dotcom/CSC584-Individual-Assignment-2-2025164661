@@ -13,16 +13,3 @@ A web-based Student Profile Management System developed using the **MVC (Model-V
 * **Search Profile (Option A):** Search student records dynamically by Student ID or Student Name.
 * **Edit Profile (Option B):** Update existing student profile details while locking the primary key (`studentID`).
 * **Delete Profile (Option C):** Remove individual student records from the database with confirmation.
-
-## Screenshots
-### 1. Register Student Profile (`index.jsp`)
-![Register Profile](screenshots/register.png)
-
-### 2. Submitted Profile Confirmation (`profile.jsp`)
-![Profile Saved](screenshots/profile.png)
-
-### 3. All Student Profiles & Search (`viewProfiles.jsp`)
-![View Profiles](screenshots/view_profiles.png)
-
-### 4. Edit Student Profile (`editProfile.jsp`)
-![Edit Profile](screenshots/edit_profile.png)
