@@ -1,18 +1,24 @@
 # CSC584 Individual Assignment 2 – Student Profile Management System
 
-* **Student Name:** Alif Imran Bin Thaffawi
-* **Student ID:** 2025164661
-* **Course:** CSC584 – Enterprise Programming
+- **Student Name:** Alif Imran Bin Thaffawi
+- **Student ID:** 2025164661
+- **Course:** CSC584 – Enterprise Programming
 
 ## Project Description
 A web-based Student Profile Management System developed using the **MVC (Model-View-Controller)** architecture in NetBeans IDE 8.2 with Java Servlets, JavaBeans, JSP, JDBC, and Apache Derby (Java DB).
 
 ## Implemented Features
-* **Create Profile:** Register new student profiles via HTML/JSP forms and store them in `StudentProfileDB`.
-* **View All Profiles:** Display all stored student records in a structured table layout.
-* **Search Profile (Option A):** Search student records dynamically by Student ID or Student Name.
-* **Edit Profile (Option B):** Update existing student profile details while locking the primary key (`studentID`).
-* **Delete Profile (Option C):** Remove individual student records from the database with confirmation.
+- **Create Profile:** Register new student profiles via HTML/JSP forms and store them in `StudentProfilesDB`.
+- **View All Profiles:** Display all stored student records in a structured table layout.
+- **Search Profile (Option A):** Search student records dynamically by Student ID or Student Name.
+- **Edit Profile (Option B):** Update existing student profile details while locking the primary key (`studentID`).
+- **Delete Profile (Option C):** Remove individual student records from the database with confirmation.
+
+## Database Setup Note
+The Apache Derby database is not generated automatically when downloading or cloning this repository. Before running the application:
+1. Start **Java DB (Apache Derby)** in NetBeans (**Services** → **Databases** → **Java DB** → **Start Server**).
+2. Create a database named **`StudentProfilesDB`** with username **`app`** and password **`app`** (`jdbc:derby://localhost:1527/StudentProfilesDB`).
+3. Open **`database.sql`** in NetBeans, connect to **`StudentProfilesDB`**, and execute the script to create the `Profile` table.
 
 <h3>Register Student Profile</h3>
 <img src="screenshot/Register Student Profile.png" alt="Register Student Profile" width="700" />
